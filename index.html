@@ -542,6 +542,15 @@ a.tile { text-decoration: none; color: inherit; }
 .guide h3 { font-family: var(--sans); font-size: var(--step-1); font-weight: 700; }
 .guide .std { font-size: var(--step--1); color: var(--muted); }
 .flow.short h3 { font-size: var(--step-0); }
+/* Experience by area (homepage About) */
+.range { margin-top: 48px; padding-top: 28px; border-top: 1px solid #3A342D; display: flex; flex-direction: column; gap: 22px; }
+.range-cols { display: grid; grid-template-columns: 1fr; gap: 28px; }
+@media (min-width: 860px) { .range-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
+.range-cols > div { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.range h3 { font-family: var(--sans); font-size: var(--step-0); font-weight: 700; color: var(--on-band); padding-bottom: 10px; border-bottom: 2px solid #E0646A; }
+.range ul { list-style: none; margin: 0; padding: 0; }
+.range li { padding: 10px 0; border-bottom: 1px solid #3A342D; font-size: var(--step--1); line-height: 1.5; color: var(--on-band-muted); }
+.range li:last-child { border-bottom: 0; }
 </style>
 </head>
 <body>
@@ -767,8 +776,8 @@ a.tile { text-decoration: none; color: inherit; }
           <div class="about-body">
             <span class="label red">About Strix</span>
             <h2 id="aboutTitle">Your Environmental Professional.</h2>
-            <p>Mitch has done environmental due diligence, release investigation, and cleanup work since 2015, across oil and gas midstream and chemical manufacturing. He led the Phase I and II work behind a chemical plant's change of ownership, ran due diligence on a three-site acquisition, and assessed former pipeline sites near Garber, Newkirk, and Blackwell so the land could go back to its owners. He has also managed Title V and three synthetic minor air permits, closed one regulatory consent order, and worked on two others.</p>
-            <p>He started in the field, working offshore as an electrical technician and later on rail and construction jobs. Today he, his wife, and their boys live on a working cow-calf operation in north central Oklahoma, so he knows what a property means to the family that owns it, and why its ground and water need to stay clean for the next generation. He listens first and gives straight answers, including the ones you'd rather not hear.</p>
+            <p>Mitch started his environmental career in 2015 as the field EHS representative for crude oil pipelines and terminals, and spent more than five years in midstream before moving into chemical manufacturing. Across both, he has done environmental due diligence, release investigation, and cleanup work, and has been the EHS lead when companies and plants changed hands.</p>
+            <p>Before that, he worked offshore as an electrical technician and on rail and construction jobs. Today he, his wife, and their boys live on a working cow-calf operation in north central Oklahoma, so he knows what a property means to the family that owns it, and why its ground and water need to stay clean for the next generation. He listens first and gives straight answers, including the ones you'd rather not hear.</p>
             <div class="lists">
             <div class="creds-block">
               <span class="label">Credentials</span>
@@ -789,6 +798,41 @@ a.tile { text-decoration: none; color: inherit; }
             <li><span class="num">12</span><span>Former pipeline sites assessed for landowner return</span></li>
             <li><span class="num">15</span><span>States worked in, plus Alberta and Ontario</span></li>
           </ul>
+        </div>
+        <div class="range">
+          <span class="label">Experience</span>
+          <div class="range-cols">
+          <div>
+            <h3>Due diligence and cleanup</h3>
+            <ul>
+              <li>Phase I and II work behind a chemical plant's change of ownership</li>
+              <li>Due diligence on a three-site acquisition</li>
+              <li>EHS integration lead when a midstream company was acquired</li>
+              <li>Former pipeline sites near Garber, Newkirk, and Blackwell assessed for return to landowners</li>
+              <li>Releases of crude, diesel, gasoline, and acids</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Compliance and reporting</h3>
+            <ul>
+              <li>Title V and three synthetic minor air permits</li>
+              <li>One regulatory consent order closed, two others worked</li>
+              <li>5+ years in process safety at gas plants and chemical plants</li>
+              <li>TRI Form R and Tier II reporting across multiple sites and states</li>
+              <li>FIFRA Section 7 and TSCA new chemical notices</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Pipelines and terminals</h3>
+            <ul>
+              <li>Field EHS representative, then safety manager, for crude oil pipelines and terminals</li>
+              <li>Operator qualification under PHMSA Part 195 for maintenance, mechanic, I&amp;E, measurement, and corrosion technicians</li>
+              <li>Tank files from build date through API 653 inspections, floating roof seal and shell checks, and repairs</li>
+              <li>Safety programs at a major Houston Ship Channel crude oil terminal brought up to standard after its acquisition</li>
+              <li>Site control for 31 tank inspections, a terminal build, and a 16-inch pipeline, with no injuries</li>
+            </ul>
+          </div>
+          </div>
         </div>
       </div>
     </section>
