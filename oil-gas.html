@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Strix Technical Services LLC","url":"https://strixtechnical.com/","email":"mterry@strixtechnical.com","telephone":"+1-918-303-2491","image":"https://strixtechnical.com/og-image.jpg","logo":"https://strixtechnical.com/apple-touch-icon.png","description":"Phase I Environmental Site Assessments, stormwater plans, and EHS support across Oklahoma, Kansas, Arkansas, and North Texas. Clear answers from the person who walks your site.","areaServed":[{"@type":"State","name":"Oklahoma"},{"@type":"State","name":"Kansas"},{"@type":"State","name":"Arkansas"},{"@type":"State","name":"Texas"}],"founder":{"@type":"Person","name":"Mitch Terry","jobTitle":"Principal"},"knowsAbout":["Phase I Environmental Site Assessment","ASTM E1527-21","All Appropriate Inquiries","Transaction screens","Stormwater Pollution Prevention Plans","Spill response planning","EHS gap assessments"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Strix Technical Services LLC","url":"https://strixtechnical.com/","email":"mterry@strixtechnical.com","telephone":"+1-918-303-2491","image":"https://strixtechnical.com/og-image.jpg","logo":"https://strixtechnical.com/apple-touch-icon.png","description":"Phase I Environmental Site Assessments for lenders, environmental and safety help for oil and gas operators, and compliance help for farms and ag retailers across Oklahoma, Kansas, Arkansas, and North Texas.","areaServed":[{"@type":"State","name":"Oklahoma"},{"@type":"State","name":"Kansas"},{"@type":"State","name":"Arkansas"},{"@type":"State","name":"Texas"}],"founder":{"@type":"Person","name":"Mitch Terry","jobTitle":"Principal"},"knowsAbout":["Phase I Environmental Site Assessment","ASTM E1527-21","All Appropriate Inquiries","Transaction screens","Stormwater Pollution Prevention Plans","Spill response planning","EHS gap assessments","Oil and gas release response","FIFRA containment and Section 7 reporting","EPCRA Tier II reporting","TRI Form R reporting","SPCC plans","Anhydrous ammonia safety"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap">
@@ -507,6 +507,41 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
   #why .values p { display: none; }
   body { padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Dec 2026: three doors, page nav, proof strip, quick guide */
+.nav a.link[aria-current="page"] { color: var(--red-ink); }
+@media (max-width: 860px) { .nav a.link { display: none; } }
+@media (min-width: 861px) and (max-width: 1080px) { .nav { gap: 18px; } .nav a.about-link { display: none; } }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.foot-nav a { text-decoration: none; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); padding: 8px 0; }
+.foot-nav a:hover { color: var(--red-ink); }
+a.tile { text-decoration: none; color: inherit; }
+.door { border-top: 3px solid var(--ink); gap: 12px; }
+.door.new { border-top-color: var(--red); }
+.door p { flex: none; }
+.door ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.door ul li { position: relative; padding-left: 16px; }
+.door ul li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--red); transform: rotate(45deg); }
+.door .tile-link { margin-top: 8px; }
+.door-tag { margin-left: 8px; padding: 1px 7px; border: 1px solid var(--red-ink); color: var(--red-ink); letter-spacing: .1em; }
+.tile.wide { grid-column: 1 / -1; }
+.tile .std { flex: none; font-size: var(--step--1); color: var(--ink); max-width: 60em; }
+.lead-to { display: block; margin-top: 48px; }
+.proof-band { background: var(--panel); }
+.proof-band .section { border-top: 0; padding-block: 40px; }
+.proof { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 20px 32px; }
+@media (min-width: 640px) { .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .proof { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.proof li { display: flex; flex-direction: column; gap: 6px; padding-top: 14px; border-top: 2px solid var(--red); min-width: 0; }
+.proof strong { font-weight: 700; }
+.proof span { color: var(--muted); font-size: var(--step--1); line-height: 1.5; }
+.guide { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 860px) { .guide { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+.guide > div { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 24px 22px; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--ink); }
+.guide > div.yes { border-top-color: var(--red); }
+.guide h3 { font-family: var(--sans); font-size: var(--step-1); font-weight: 700; }
+.guide .std { font-size: var(--step--1); color: var(--muted); }
+.flow.short h3 { font-size: var(--step-0); }
 </style>
 </head>
 <body>
@@ -524,9 +559,10 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
       </span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a class="link" href="#services">Services</a>
-      <a class="link" href="#about">About</a>
-      <a class="link" href="/">Phase I</a>
+      <a class="link" href="/lenders">Lenders</a>
+      <a class="link" href="/oil-gas" aria-current="page">Oil and gas</a>
+      <a class="link" href="/agriculture">Agriculture</a>
+      <a class="link about-link" href="/#about">About</a>
       <a class="btn small primary" href="#request"><span>Request<span class="hide-sm"> info</span></span></a>
     </nav>
   </div>
@@ -631,7 +667,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
           <a class="tile-link" href="#request" data-service="Oil and gas: EHS programs">Request this</a>
         </article>
       </div>
-      <p class="also-line">Lending on or buying a property with oil field history? <a class="tile-link" href="/#services">See Phase I ESAs</a></p>
+      <p class="also-line">Lending on or buying a property with oil field history? <a class="tile-link" href="/lenders">See Phase I ESAs</a></p>
       <p class="note">Not offered: air permitting, emissions work, PE stamps. We'll refer you.</p>
     </div>
   </section>
@@ -816,6 +852,13 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
       <div>Serving Oklahoma, Kansas, Arkansas, and North Texas</div>
       </div>
     </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/lenders">Lenders</a>
+      <a href="/oil-gas">Oil and gas</a>
+      <a href="/agriculture">Agriculture</a>
+      <a href="/#about">About</a>
+      <a href="#request">Request info</a>
+    </nav>
     <div>&copy; 2026 Strix Technical Services LLC</div>
   </div>
 </footer>

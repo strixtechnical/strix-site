@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Strix Technical Services | Phase I Environmental Site Assessments</title>
-<meta name="description" content="Phase I Environmental Site Assessments, stormwater plans, and EHS support across Oklahoma, Kansas, Arkansas, and North Texas. Clear answers from the person who walks your site.">
+<title>Strix Technical Services | Environmental Due Diligence and Compliance</title>
+<meta name="description" content="Phase I ESAs for lenders, environmental and safety help for oil and gas operators, and compliance help for farms and ag retailers across Oklahoma, Kansas, Arkansas, and North Texas.">
 <link rel="canonical" href="https://strixtechnical.com/">
 <meta name="theme-color" content="#16130F">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Strix Technical Services">
 <meta property="og:title" content="Strix Technical Services | Clear environmental and regulatory answers">
-<meta property="og:description" content="Phase I Environmental Site Assessments, stormwater plans, and EHS support across Oklahoma, Kansas, Arkansas, and North Texas. Clear answers from the person who walks your site.">
+<meta property="og:description" content="Phase I ESAs for lenders, environmental and safety help for oil and gas operators, and compliance help for farms and ag retailers across Oklahoma, Kansas, Arkansas, and North Texas.">
 <meta property="og:url" content="https://strixtechnical.com/">
 <meta property="og:image" content="https://strixtechnical.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Strix Technical Services LLC","url":"https://strixtechnical.com/","email":"mterry@strixtechnical.com","telephone":"+1-918-303-2491","image":"https://strixtechnical.com/og-image.jpg","logo":"https://strixtechnical.com/apple-touch-icon.png","description":"Phase I Environmental Site Assessments, stormwater plans, and EHS support across Oklahoma, Kansas, Arkansas, and North Texas. Clear answers from the person who walks your site.","areaServed":[{"@type":"State","name":"Oklahoma"},{"@type":"State","name":"Kansas"},{"@type":"State","name":"Arkansas"},{"@type":"State","name":"Texas"}],"founder":{"@type":"Person","name":"Mitch Terry","jobTitle":"Principal"},"knowsAbout":["Phase I Environmental Site Assessment","ASTM E1527-21","All Appropriate Inquiries","Transaction screens","Stormwater Pollution Prevention Plans","Spill response planning","EHS gap assessments"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Strix Technical Services LLC","url":"https://strixtechnical.com/","email":"mterry@strixtechnical.com","telephone":"+1-918-303-2491","image":"https://strixtechnical.com/og-image.jpg","logo":"https://strixtechnical.com/apple-touch-icon.png","description":"Phase I Environmental Site Assessments for lenders, environmental and safety help for oil and gas operators, and compliance help for farms and ag retailers across Oklahoma, Kansas, Arkansas, and North Texas.","areaServed":[{"@type":"State","name":"Oklahoma"},{"@type":"State","name":"Kansas"},{"@type":"State","name":"Arkansas"},{"@type":"State","name":"Texas"}],"founder":{"@type":"Person","name":"Mitch Terry","jobTitle":"Principal"},"knowsAbout":["Phase I Environmental Site Assessment","ASTM E1527-21","All Appropriate Inquiries","Transaction screens","Stormwater Pollution Prevention Plans","Spill response planning","EHS gap assessments","Oil and gas release response","FIFRA containment and Section 7 reporting","EPCRA Tier II reporting","TRI Form R reporting","SPCC plans","Anhydrous ammonia safety"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap">
@@ -493,6 +493,41 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 .look-grid > * { min-width: 0; }
 .look-head { font-family: var(--display); font-weight: 700; font-size: var(--step-4); line-height: 1.02; margin-top: 14px; }
 .look-grid p { font-size: var(--step-1); line-height: 1.6; color: var(--on-band-muted); max-width: 34em; }
+
+/* Dec 2026: three doors, page nav, proof strip, quick guide */
+.nav a.link[aria-current="page"] { color: var(--red-ink); }
+@media (max-width: 860px) { .nav a.link { display: none; } }
+@media (min-width: 861px) and (max-width: 1080px) { .nav { gap: 18px; } .nav a.about-link { display: none; } }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.foot-nav a { text-decoration: none; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); padding: 8px 0; }
+.foot-nav a:hover { color: var(--red-ink); }
+a.tile { text-decoration: none; color: inherit; }
+.door { border-top: 3px solid var(--ink); gap: 12px; }
+.door.new { border-top-color: var(--red); }
+.door p { flex: none; }
+.door ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.door ul li { position: relative; padding-left: 16px; }
+.door ul li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--red); transform: rotate(45deg); }
+.door .tile-link { margin-top: 8px; }
+.door-tag { margin-left: 8px; padding: 1px 7px; border: 1px solid var(--red-ink); color: var(--red-ink); letter-spacing: .1em; }
+.tile.wide { grid-column: 1 / -1; }
+.tile .std { flex: none; font-size: var(--step--1); color: var(--ink); max-width: 60em; }
+.lead-to { display: block; margin-top: 48px; }
+.proof-band { background: var(--panel); }
+.proof-band .section { border-top: 0; padding-block: 40px; }
+.proof { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 20px 32px; }
+@media (min-width: 640px) { .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .proof { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.proof li { display: flex; flex-direction: column; gap: 6px; padding-top: 14px; border-top: 2px solid var(--red); min-width: 0; }
+.proof strong { font-weight: 700; }
+.proof span { color: var(--muted); font-size: var(--step--1); line-height: 1.5; }
+.guide { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 860px) { .guide { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+.guide > div { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 24px 22px; background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--ink); }
+.guide > div.yes { border-top-color: var(--red); }
+.guide h3 { font-family: var(--sans); font-size: var(--step-1); font-weight: 700; }
+.guide .std { font-size: var(--step--1); color: var(--muted); }
+.flow.short h3 { font-size: var(--step-0); }
 </style>
 </head>
 <body>
@@ -510,16 +545,16 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
       </span>
     </a>
     <nav class="nav" aria-label="Main">
-      <a class="link" href="#services">Services</a>
+      <a class="link" href="/lenders">Lenders</a>
       <a class="link" href="/oil-gas">Oil and gas</a>
-      <a class="link" href="#about">About</a>
+      <a class="link" href="/agriculture">Agriculture</a>
+      <a class="link about-link" href="#about">About</a>
       <a class="btn small primary" href="#request"><span>Request<span class="hide-sm"> info</span></span></a>
     </nav>
   </div>
 </header>
-<div class="dark-zone">
-
 <main id="top">
+<div class="dark-zone">
   <section class="brand-hero" aria-label="Strix Technical Services">
     <figure class="bh-photo">
       <img src="owl-hero.jpg" alt="" fetchpriority="high" width="700" height="1000">
@@ -531,13 +566,12 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
         <p class="bh-sub">Technical Services LLC</p>
         <p class="bh-tag">Clarity<b>|</b>Diligence<b>|</b>Look Again</p>
       </div>
-      <h1 class="bh-head">Clear environmental and regulatory answers from the person who walks your site.</h1>
-      <p class="bh-lede">Phase I environmental site assessments and compliance work for community banks, SBA 504 lenders (CDCs), landowners, and businesses. Flat fee, straight answers, no runaround.</p>
+      <h1 class="bh-head">Clear answers on environmental risk and compliance, from the person who walks your site.</h1>
+      <p class="bh-lede">For lenders, oil and gas operators, and farms and ag businesses across Oklahoma, Kansas, Arkansas, and North Texas. Flat fee, straight answers, no runaround.</p>
       <div class="ctas">
-        <a class="btn primary" href="#request">Request a Phase I proposal</a>
-        <a class="btn" href="#services">See what's included</a>
+        <a class="btn primary" href="#doors">Find your service</a>
+        <a class="btn" href="tel:+19183032491">Call 918-303-2491</a>
       </div>
-      <p class="bh-alt">Oil and gas operator? <a class="tile-link" href="/oil-gas">See operator services</a></p>
     </div>
   </section>
 </div>
@@ -545,6 +579,51 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 
 
 
+
+  <section id="doors" aria-labelledby="doorsTitle">
+    <div class="wrap section">
+      <div class="section-head">
+        <span class="label red">Who we work with</span>
+        <h2 id="doorsTitle">Three kinds of work. One standard.</h2>
+        <p>Pick the one that fits. Every job gets the same person, the same care, and a straight answer.</p>
+      </div>
+      <div class="tiles">
+        <a class="tile door" href="/lenders">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Lenders and buyers</span></div>
+          <h3>Phase I assessments and property screens</h3>
+          <p>Phase I ESAs to ASTM E1527&#8209;21, and lighter screens for smaller loans. For community banks, SBA 504 lenders, and buyers, on your closing schedule. Insured, with E&amp;O certificates on request.</p>
+          <ul>
+            <li>Phase I ESAs</li>
+            <li>Property screens</li>
+            <li>SBA reliance letters</li>
+          </ul>
+          <span class="tile-link">Lender services</span>
+        </a>
+        <a class="tile door" href="/oil-gas">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Oil and gas</span></div>
+          <h3>Releases, locations, and EHS programs</h3>
+          <p>Spill and release help, due diligence when a lease changes hands, and safety programs that run the same at every site. Release in progress? Call now.</p>
+          <ul>
+            <li>Release response and closure</li>
+            <li>Lease returns and site releases</li>
+            <li>EHS gap reviews</li>
+          </ul>
+          <span class="tile-link">Operator services</span>
+        </a>
+        <a class="tile door new" href="/agriculture">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Agriculture <span class="door-tag">New</span></span></div>
+          <h3>Compliance and land help, from people who live it</h3>
+          <p>Compliance check-ups for co-ops and applicators, chemical reporting, spill plans, and oil field reviews for landowners.</p>
+          <ul>
+            <li>Co-op compliance check-ups</li>
+            <li>Tier II and Form R reporting</li>
+            <li>Old wells, pits, and brine scars</li>
+          </ul>
+          <span class="tile-link">Agriculture services</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <section id="why" aria-labelledby="uniqTitle">
     <div class="wrap section">
@@ -575,48 +654,12 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
     </div>
   </section>
 
-  <section id="services">
+  <section id="services" aria-labelledby="alsoTitle">
     <div class="wrap section">
       <div class="section-head">
-        <span class="label red">Services</span>
-        <h2>Due diligence first. Practical compliance after.</h2>
-        <p>Strix leads with Phase I due diligence and backs it with environmental and safety work for the people who own and run the sites.</p>
+        <span class="label red">Also from Strix</span>
+        <h2 id="alsoTitle">Compliance work for any site.</h2>
       </div>
-
-      <div class="feature">
-        <div>
-          <div class="feature-top">
-            <svg class="logo plate feature-badge" viewBox="-3 -3 150 152" aria-hidden="true" focusable="false"><use href="#lg-badge"/></svg>
-            <span class="label">Primary service</span>
-          </div>
-          <h3>Phase I Environmental Site Assessment</h3>
-          <p>A Phase I tells you whether a property carries environmental risk before you lend on it, buy it, or sell it. Each assessment is performed to ASTM E1527‑21 and EPA's All Appropriate Inquiries rule, and written to stand up to SBA, USDA, and bank review.</p>
-          <p class="std">For commercial, industrial, and agricultural properties, including oil and gas and light manufacturing sites.</p>
-          <p class="std">Need something lighter? Transaction screens are available for smaller, lower risk loans.</p>
-          <a class="tile-link" href="#request" data-service="Phase I ESA">Request a Phase I</a>
-        </div>
-        <div>
-          <span class="label">What you get</span>
-          <ul class="checks">
-            <li><svg class="logo bullet face" viewBox="-3 -3 106 124" aria-hidden="true" focusable="false"><use href="#lg-face"/></svg><span>Federal, state, and tribal database review plus historical sources such as aerial photos, fire insurance maps, and city directories</span></li>
-            <li><svg class="logo bullet face" viewBox="-3 -3 106 124" aria-hidden="true" focusable="false"><use href="#lg-face"/></svg><span>Site reconnaissance with a photo log of the property and adjoining sites</span></li>
-            <li><svg class="logo bullet face" viewBox="-3 -3 106 124" aria-hidden="true" focusable="false"><use href="#lg-face"/></svg><span>Interviews with the owner, occupants, and local officials</span></li>
-            <li><svg class="logo bullet face" viewBox="-3 -3 106 124" aria-hidden="true" focusable="false"><use href="#lg-face"/></svg><span>Clear findings on recognized environmental conditions (RECs, CRECs, HRECs) and data gaps</span></li>
-            <li><svg class="logo bullet face" viewBox="-3 -3 106 124" aria-hidden="true" focusable="false"><use href="#lg-face"/></svg><span>Signed report delivered as a PDF your lender can file</span></li>
-          </ul>
-        </div>
-        <div class="checklist">
-          <span class="label">What the file needs</span>
-          <dl>
-            <div><dt>Standard</dt><dd>ASTM E1527&#8209;21 and EPA All Appropriate Inquiries</dd></div>
-            <div><dt>Signed by</dt><dd>Environmental Professional per 40 CFR 312.10</dd></div>
-            <div><dt>Reliance</dt><dd>Reliance letter naming your lender, plus the CDC and SBA when the loan requires them</dd></div>
-            <div><dt>Turnaround</dt><dd>Set to your closing date, in writing, in the proposal</dd></div>
-            <div><dt>Pricing</dt><dd>Flat fee, quoted up front</dd></div>
-          </dl>
-        </div>
-      </div>
-
       <div class="tiles">
         <article class="tile">
           <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Environmental</span></div>
@@ -637,84 +680,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
           <a class="tile-link" href="#request" data-service="EHS gap assessment">Request this</a>
         </article>
       </div>
-      <p class="also-line">Run oil and gas locations? <a class="tile-link" href="/oil-gas">See operator services</a></p>
-      <p class="also-line">Something else? <a class="tile-link" href="#request" data-service="Something else">Ask</a></p>
       <p class="note">Strix is not a professional engineering firm and does not prepare plans that require a PE stamp.</p>
-    </div>
-  </section>
-
-  <section id="phase-1" aria-labelledby="howTitle">
-    <div class="wrap section">
-      <div class="howtop">
-        <div class="section-head">
-        <span class="label red">How it works</span>
-        <h2 id="howTitle">Know the ground before you close on it.</h2>
-        <p>Five steps from the first call to the signed report, set to your schedule.</p>
-      </div>
-        <figure class="plan">
-        <svg viewBox="0 0 420 340" role="img" aria-labelledby="planTitle">
-          <title id="planTitle">Illustrative plan view of a commercial parcel with an office, a shop, and a former tank pad circled for review</title>
-          <defs>
-            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-              <path d="M20 0H0V20" class="sp-grid"/>
-            </pattern>
-          </defs>
-          <rect width="420" height="340" fill="url(#grid)"/>
-          <path class="sp-contour" d="M0 40 C 80 20, 150 60, 230 34 S 360 10, 420 30"/>
-          <path class="sp-contour" d="M0 96 C 70 76, 160 120, 250 92 S 370 66, 420 84"/>
-          <path class="sp-contour" d="M0 158 C 90 134, 170 178, 260 150 S 380 128, 420 144"/>
-          <path class="sp-contour" d="M0 222 C 80 204, 180 240, 270 214 S 380 196, 420 208"/>
-          <rect class="sp-road" x="0" y="292" width="420" height="22"/>
-          <text class="sp-text" x="14" y="306">COUNTY ROAD</text>
-          <polygon class="sp-parcel" points="62,58 344,44 364,276 52,284"/>
-          <text class="sp-text sp-ink" x="76" y="80">PARCEL ±6.8 AC</text>
-          <path class="sp-drive" d="M150 292 L150 252 L210 252 M162 292 L162 262 L210 262"/>
-          <rect class="sp-bldg" x="96" y="186" width="74" height="48"/>
-          <text class="sp-text" x="104" y="250">OFFICE</text>
-          <rect class="sp-bldg" x="212" y="168" width="100" height="70"/>
-          <text class="sp-text" x="220" y="182">SHOP</text>
-          <circle class="sp-small" cx="128" cy="128" r="4"/>
-          <text class="sp-text" x="138" y="131">WELL</text>
-          <rect class="sp-small" x="288" y="104" width="20" height="12"/>
-          <circle class="sp-finding" cx="298" cy="110" r="26"/>
-          <path class="sp-leader" d="M274 98 L246 74 L196 74"/>
-          <text class="sp-red" x="196" y="68">FORMER TANK PAD</text>
-          <g transform="translate(386 40)">
-            <path class="sp-small" d="M0 -18 L7 6 L0 1 L-7 6 Z"/>
-            <text class="sp-text sp-ink" x="-4" y="20">N</text>
-          </g>
-          <path class="sp-scale" d="M300 326 H400 M300 321 V331 M350 323 V329 M400 321 V331"/>
-          <text class="sp-text" x="292" y="330" text-anchor="end">200 FT</text>
-        </svg>
-        <figcaption>Illustrative site plan.</figcaption>
-      </figure>
-      </div>
-      <ol class="flow">
-        <li>
-          <h3>You reach out</h3>
-          <p>Call, email, or send a request below.</p>
-        </li>
-        <li>
-          <h3>We follow up within one business day</h3>
-          <p>A short call to learn the site, the deal, and what your closing needs.</p>
-        </li>
-        <li>
-          <h3>You get a proposal</h3>
-          <p>Scope, flat fee, and delivery date, within one business day of that call.</p>
-        </li>
-        <li>
-          <h3>We do the work</h3>
-          <p>Records research, the site visit, and interviews.</p>
-        </li>
-        <li>
-          <h3>You get the report and a walkthrough</h3>
-          <p>A clear report, plus a call to talk through what we found and what it means for you.</p>
-        </li>
-      </ol>
-      <div class="shelf">
-        <span class="label">Timing matters</span>
-        <p>A Phase I has a shelf life. Key parts of the assessment must be completed within 180 days before you take title, so order once the deal is real and the closing date is set.</p>
-      </div>
     </div>
   </section>
 
@@ -802,7 +768,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
           </div>
         </div>
         <div class="record">
-          <span class="label">Track record since 2015, approximate counts</span>
+          <span class="label">Track record since 2015</span>
           <ul class="stats">
             <li><span class="num">16</span><span>Phase II-level site assessments</span></li>
             <li><span class="num">5</span><span>Phase I ESAs managed or reviewed</span></li>
@@ -831,7 +797,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
           <div class="section-head">
             <span class="label red">Request information</span>
             <h2 id="reqTitle">Tell us about your project.</h2>
-            <p>Pick the project type that fits and send the basics, including any closing date. You'll hear back within one business day. Not sure what a site needs? Call, and you'll get a straight answer.</p>
+            <p>Pick the project type that fits and send the basics, including any closing date. You'll hear back within one business day. A release in progress? Call 918-303-2491 now.</p>
           </div>
           <div class="direct">
             <div class="item">
@@ -862,10 +828,12 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
               <select id="f-service" name="service" required>
                 <option value="" disabled selected>Select the closest fit</option>
                 <option>Phase I ESA</option>
+                <option>Property screen</option>
                 <option>Stormwater plan (SWPPP)</option>
                 <option>Spill response or emergency plan</option>
                 <option>EHS gap assessment</option>
                 <option>Oil and gas operator work</option>
+                <option>Ag compliance check-up</option>
                 <option>Something else</option>
               </select>
             </div>
@@ -921,6 +889,13 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
       <div>Serving Oklahoma, Kansas, Arkansas, and North Texas</div>
       </div>
     </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/lenders">Lenders</a>
+      <a href="/oil-gas">Oil and gas</a>
+      <a href="/agriculture">Agriculture</a>
+      <a href="/#about">About</a>
+      <a href="#request">Request info</a>
+    </nav>
     <div>&copy; 2026 Strix Technical Services LLC</div>
   </div>
 </footer>
