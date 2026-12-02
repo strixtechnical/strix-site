@@ -496,7 +496,21 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 
 /* Dec 2026: three doors, page nav, proof strip, quick guide */
 .nav a.link[aria-current="page"] { color: var(--red-ink); }
-@media (max-width: 860px) { .nav a.link { display: none; } }
+.nav { margin-left: auto; }
+.head-cta { margin-left: 12px; }
+@media (max-width: 860px) {
+  .site-head .wrap { flex-wrap: wrap; row-gap: 2px; }
+  .head-cta { margin-left: auto; }
+  .nav { order: 3; width: 100%; margin-left: 0; gap: 18px; overflow-x: auto; scrollbar-width: none; }
+  .nav a.link { display: inline-block; flex: none; font-size: 0.6875rem; letter-spacing: .12em; padding: 8px 0 6px; white-space: nowrap; }
+  html { scroll-padding-top: 112px; }
+}
+@media (max-width: 380px) {
+  .head-cta { padding: 9px 12px; }
+  .brand .sub { letter-spacing: .22em; }
+  .nav { gap: 12px; }
+  .nav a.link { letter-spacing: .08em; }
+}
 @media (min-width: 861px) and (max-width: 1080px) { .nav { gap: 18px; } .nav a.about-link { display: none; } }
 .foot-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .foot-nav a { text-decoration: none; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); padding: 8px 0; }
@@ -549,8 +563,8 @@ a.tile { text-decoration: none; color: inherit; }
       <a class="link" href="/oil-gas">Oil and gas</a>
       <a class="link" href="/agriculture">Agriculture</a>
       <a class="link about-link" href="#about">About</a>
-      <a class="btn small primary" href="#request"><span>Request<span class="hide-sm"> info</span></span></a>
     </nav>
+    <a class="btn small primary head-cta" href="#request"><span>Request<span class="hide-sm"> info</span></span></a>
   </div>
 </header>
 <main id="top">
