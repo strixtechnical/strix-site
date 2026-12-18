@@ -858,6 +858,20 @@ a.tile { text-decoration: none; color: inherit; }
 /* Set this to a Formspree (or similar) endpoint when the site goes live. Empty = preview mode. */
 const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzrC2ef-2YMas6HdehD2xM4JllRlnaO7fp8DU_INrqc-mO6JUvREYWm6ztq0YbPBbnNBg/exec";
 
+/* Lead source tag from QR codes and links, e.g. ?src=op-lend-1217. Kept for the visit and
+   added to the Details column of the request, so the Strix Leads sheet shows what brought them. */
+const LEAD_SRC = (function () {
+  try {
+    const q = (new URLSearchParams(location.search).get("src") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 40);
+    if (q) { sessionStorage.setItem("strix_src", q); return q; }
+    return sessionStorage.getItem("strix_src") || "";
+  } catch (e) { return ""; }
+})();
+function withSource(fd) {
+  if (LEAD_SRC) fd.set("message", ((fd.get("message") || "") + "\n\nSource: " + LEAD_SRC).trim());
+  return fd;
+}
+
 (function () {
   const form = document.getElementById("reqForm");
   const status = document.getElementById("formStatus");
@@ -893,7 +907,7 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzrC2ef-2YMas6Hde
     try {
       const res = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        body: new URLSearchParams(new FormData(form))
+        body: new URLSearchParams(withSource(new FormData(form)))
       });
       const data = await res.json();
       if (!res.ok || data.result !== "success") throw new Error(data.message || res.status);
