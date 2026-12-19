@@ -518,13 +518,11 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 a.tile { text-decoration: none; color: inherit; }
 .door { border-top: 3px solid var(--ink); gap: 12px; }
 @media (min-width: 860px) { #doors .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.door.new { border-top-color: var(--red); }
 .door p { flex: none; }
 .door ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
 .door ul li { position: relative; padding-left: 16px; }
 .door ul li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--red); transform: rotate(45deg); }
 .door .tile-link { margin-top: 8px; }
-.door-tag { margin-left: 8px; padding: 1px 7px; border: 1px solid var(--red-ink); color: var(--red-ink); letter-spacing: .1em; }
 .tile.wide { grid-column: 1 / -1; }
 .tile .std { flex: none; font-size: var(--step--1); color: var(--ink); max-width: 60em; }
 .lead-to { display: block; margin-top: 48px; }
@@ -638,8 +636,8 @@ a.tile { text-decoration: none; color: inherit; }
           </ul>
           <span class="tile-link">Operator services</span>
         </a>
-        <a class="tile door new" href="/industrial">
-          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Industrial <span class="door-tag">New</span></span></div>
+        <a class="tile door" href="/industrial">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Industrial</span></div>
           <h3>Safety programs, reporting, and air permits</h3>
           <p>OSHA programs your supervisors can run, chemical reporting filed on time, and help living with your air permit. For plants, manufacturers, and the contractors who work in them.</p>
           <ul>
