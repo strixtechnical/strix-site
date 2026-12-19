@@ -517,6 +517,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 .foot-nav a:hover { color: var(--red-ink); }
 a.tile { text-decoration: none; color: inherit; }
 .door { border-top: 3px solid var(--ink); gap: 12px; }
+@media (min-width: 860px) { #doors .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .door.new { border-top-color: var(--red); }
 .door p { flex: none; }
 .door ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
@@ -573,6 +574,7 @@ a.tile { text-decoration: none; color: inherit; }
     <nav class="nav" aria-label="Main">
       <a class="link" href="/lenders">Lenders</a>
       <a class="link" href="/oil-gas">Oil and gas</a>
+      <a class="link" href="/industrial">Industrial</a>
       <a class="link" href="/agriculture">Agriculture</a>
       <a class="link about-link" href="#about">About</a>
     </nav>
@@ -593,7 +595,7 @@ a.tile { text-decoration: none; color: inherit; }
         <p class="bh-tag">Clarity<b>|</b>Diligence<b>|</b>Look Again</p>
       </div>
       <h1 class="bh-head">Clear answers on environmental risk and compliance, from the person who walks your site.</h1>
-      <p class="bh-lede">For lenders, oil and gas operators, and farms and ag businesses across Oklahoma, Kansas, Arkansas, and North Texas. Flat fee, straight answers, no runaround.</p>
+      <p class="bh-lede">For lenders, oil and gas operators, plants and contractors, and farms and ag businesses across Oklahoma, Kansas, Arkansas, and North Texas. Flat fee, straight answers, no runaround.</p>
       <div class="ctas">
         <a class="btn primary" href="#doors">Find your service</a>
         <a class="btn" href="tel:+19183032491">Call 918-303-2491</a>
@@ -610,7 +612,7 @@ a.tile { text-decoration: none; color: inherit; }
     <div class="wrap section">
       <div class="section-head">
         <span class="label red">Who we work with</span>
-        <h2 id="doorsTitle">Three kinds of work. One standard.</h2>
+        <h2 id="doorsTitle">Four kinds of work. One standard.</h2>
         <p>Pick the one that fits. Every job gets the same person, the same care, and a straight answer.</p>
       </div>
       <div class="tiles">
@@ -636,8 +638,19 @@ a.tile { text-decoration: none; color: inherit; }
           </ul>
           <span class="tile-link">Operator services</span>
         </a>
-        <a class="tile door new" href="/agriculture">
-          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Agriculture <span class="door-tag">New</span></span></div>
+        <a class="tile door new" href="/industrial">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Industrial <span class="door-tag">New</span></span></div>
+          <h3>Safety programs, reporting, and air permits</h3>
+          <p>OSHA programs your supervisors can run, chemical reporting filed on time, and help living with your air permit. For plants, manufacturers, and the contractors who work in them.</p>
+          <ul>
+            <li>OSHA safety programs</li>
+            <li>Tier II, TRI, and stormwater</li>
+            <li>Air permit compliance</li>
+          </ul>
+          <span class="tile-link">Industrial services</span>
+        </a>
+        <a class="tile door" href="/agriculture">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Agriculture</span></div>
           <h3>Compliance and land help, from people who live it</h3>
           <p>Compliance check-ups for co-ops and applicators, chemical reporting, spill plans, and oil field reviews for landowners.</p>
           <ul>
@@ -956,6 +969,7 @@ a.tile { text-decoration: none; color: inherit; }
       <a href="#top">Home</a>
       <a href="/lenders">Lenders</a>
       <a href="/oil-gas">Oil and gas</a>
+      <a href="/industrial">Industrial</a>
       <a href="/agriculture">Agriculture</a>
       <a href="/#about">About</a>
       <a href="#request">Request info</a>
