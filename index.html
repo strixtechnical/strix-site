@@ -517,7 +517,7 @@ form { position: relative; display: grid; grid-template-columns: 1fr; gap: 18px;
 .foot-nav a:hover { color: var(--red-ink); }
 a.tile { text-decoration: none; color: inherit; }
 .door { border-top: 3px solid var(--ink); gap: 12px; }
-@media (min-width: 860px) { #doors .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 860px) { #doors .tiles, #services .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .door p { flex: none; }
 .door ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; flex: 1; }
 .door ul li { position: relative; padding-left: 16px; }
@@ -632,7 +632,7 @@ a.tile { text-decoration: none; color: inherit; }
           <ul>
             <li>Release response and closure</li>
             <li>Lease returns and site releases</li>
-            <li>EHS gap reviews</li>
+            <li>EHS gap reviews and fractional support</li>
           </ul>
           <span class="tile-link">Operator services</span>
         </a>
@@ -644,6 +644,7 @@ a.tile { text-decoration: none; color: inherit; }
             <li>OSHA safety programs</li>
             <li>Tier II, TRI, and stormwater</li>
             <li>Air permit compliance</li>
+            <li>ISNetworld and Avetta upkeep</li>
           </ul>
           <span class="tile-link">Industrial services</span>
         </a>
@@ -715,6 +716,12 @@ a.tile { text-decoration: none; color: inherit; }
           <h3>EHS Gap Assessments</h3>
           <p>OSHA and EPA gaps, ranked by risk, with a fix list.</p>
           <a class="tile-link" href="#request" data-service="EHS gap assessment">Request this</a>
+        </article>
+        <article class="tile">
+          <div class="tile-top"><svg class="logo tile-glyph" viewBox="-3 -3 110 148" aria-hidden="true" focusable="false"><use href="#lg-feather"/></svg><span class="label">Safety and compliance</span></div>
+          <h3>Fractional EHS Support</h3>
+          <p>An outside EHS lead for a set block of hours each month, mostly remote. Programs, incident reviews, training, and filings, plus ISNetworld and Avetta accounts kept current.</p>
+          <a class="tile-link" href="#request" data-service="Fractional EHS support">Request this</a>
         </article>
       </div>
       <p class="note">Strix is not a professional engineering firm and does not prepare plans that require a PE stamp.</p>
@@ -906,6 +913,7 @@ a.tile { text-decoration: none; color: inherit; }
                 <option>Stormwater plan (SWPPP)</option>
                 <option>Spill response or emergency plan</option>
                 <option>EHS gap assessment</option>
+                <option>Fractional EHS support</option>
                 <option>Oil and gas operator work</option>
                 <option>Ag compliance check-up</option>
                 <option>A free talk for your group (in person or video call)</option>
